@@ -59,17 +59,17 @@ notices are left intact. UM1 is ErnieTech's ongoing modifications.
 
 *Last updated: 2026-12-05*
 
-| Area | Status |
+| Area | Status | Why |
 |---|---|
-| Base system (6.2 Demo B + UPD1, UPD2) | ✅ Running |
-| Rebuilt nucleus with UM1 sign-on screen | ✅ Done |
-| Gopher client (REXX) | ✅ Working |
-| Internet mail: send and receive (REXX + PC relay) | ✅ Working |
-| Dedicated home server, LAN 3270 access | ✅ Done |
-| Rename of remaining text strings to MUSIC/SP UM1 | 🔄 In progress |
-| Mail menu renamed to `EMAIL` | 🔄 In progress |
-| Remove McGill "Challenge" line from sign-on | 📋 Planned |
-| UPD3 / UPD4 | ⏸ On hold (needs FORTG package) |
+| Base system (6.2 Demo B + UPD1, UPD2) | ✅ Running | Essential |
+| Rebuilt nucleus with UM1 sign-on screen | ✅ Done | Note UM1 status |
+| Gopher client (REXX) | ✅ Working | Utilized Sim390 TCPIP stack |
+| Internet mail: send and receive (REXX + PC relay) | ✅ Working | External to McGill Univ |
+| Dedicated home server, LAN 3270 access | ✅ Done | Create sandbox LAN environment |
+| Rename of remaining text strings to MUSIC/SP UM1 | 🔄 In progress | Note UM1 status |
+| Mail menu renamed to `EMAIL` | 🔄 In progress | Avoid conflict with MAIL |
+| Remove McGill "Challenge" line from sign-on | 📋 Planned | No in McGill Univ Environment |
+| UPD3 / UPD4 | ⏸ On hold (needs FORTG package) | FORTG package not located |
 
 ---
 
