@@ -137,7 +137,8 @@ CC BY-NC 4.0 for docs and MIT for code, if you decide on one.)*
 
 To McGill University and the MUSIC/SP team who built and supported the system; to the
 late Dave Edwards, whose Sim390 emulator and demo release keep MUSIC/SP alive; to Moshix
-for the advice that kept the name where it belongs; and to the H390-MUSIC community.
+for everything he does for the mainframe emulation community, Dr. Rene Ferland; and to 
+the [H390-MUSIC groups.io](https://groups.io/g/H390-MUSIC/topics) community.
 
 ---
 
