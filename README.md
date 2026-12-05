@@ -3,14 +3,15 @@
 
 **User Modified Multi-User System for Interactive Computing / System Product**
 
-A personal, non-commercial project to restore, clean up and extend McGill University's
+A personal, non-commercial project to restore and extend McGill University's
 MUSIC/SP mainframe operating system, running under the Sim390 ESA/390 emulator on an
-ordinary Windows PC and used through 3270 terminal sessions.
+ordinary Windows PC and accessed through wc3270 terminal sessions.
 
 > **Not an official McGill University release.** MUSIC/SP is the work of McGill University.
 > This is an independent project, not affiliated with, endorsed by or supported by McGill.
-> This repository contains **no** MUSIC/SP code, disk images or nucleus files: only the
-> author's own documentation and programs written from scratch.
+> This repository contains **no** MUSIC/SP internal source code. The disk images are those
+> that are distributed by Dave Edward's Sim390 project. Theauthor's own documentation and 
+> programs written are written independent of McGill or Sim390.
 
 ---
 
