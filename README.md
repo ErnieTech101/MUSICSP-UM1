@@ -143,7 +143,3 @@ for the advice that kept the name where it belongs; and to the H390-MUSIC commun
 
 At ernietech@proton.me
 
-## Contact
-
-Dave, K3DFD · Philadelphia, PA
-Gopher: `gopher://gopher.ernietech.net`
