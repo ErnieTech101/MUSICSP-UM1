@@ -65,10 +65,10 @@ notices are left intact. UM1 is ErnieTech's ongoing modifications.
 | Rebuilt nucleus with UM1 sign-on screen | ✅ Done | Note UM1 status |
 | Gopher client (REXX) | ✅ Working | Utilized Sim390 TCPIP stack |
 | Internet mail: send and receive (REXX + PC relay) | ✅ Working | External to McGill Univ |
-| Dedicated home server, LAN 3270 access | ✅ Done | Create sandbox LAN environment |
+| Dedicated home server, LAN 3270 access | ✅ Done | Create sandboxed LAN environment |
 | Rename of remaining text strings to MUSIC/SP UM1 | 🔄 In progress | Note UM1 status |
 | Mail menu renamed to `EMAIL` | 🔄 In progress | Avoid conflict with MAIL |
-| Remove McGill "Challenge" line from sign-on | 📋 Planned | No in McGill Univ Environment |
+| Remove McGill "Challenge" line from sign-on | 📋 Planned | Not in McGill Univ Environment |
 | UPD3 / UPD4 | ⏸ On hold (needs FORTG package) | FORTG package not located |
 
 ---
@@ -80,6 +80,7 @@ docs/        Project overview, change log, procedures
 rexx/        REXX programs written for the project (run on MUSIC/SP)
 gateway/     PC-side mail relay (Python)
 tools/       Helper scripts (logo generator, test stubs)
+Sim390_17/   Original Sim390_17 and Demo B plus original user/admin guides
 ```
 
 | Program | Where it runs | What it does |
