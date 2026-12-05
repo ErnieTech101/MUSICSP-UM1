@@ -1,6 +1,11 @@
 [README.md](https://github.com/user-attachments/files/35916773/README.md)
 # MUSIC/SP 6.2 UM1
 
+> [!NOTE]  
+> This project uses Claude.ai for assistance. Every effort is made to produce independent
+> thought, effort, research and coding but A.I. products are required to make this
+> project work.
+
 **User Modified Multi-User System for Interactive Computing / System Product**
 
 A personal, non-commercial project to restore and extend McGill University's
@@ -10,7 +15,7 @@ ordinary Windows PC and accessed through wc3270 terminal sessions.
 > **Not an official McGill University release.** MUSIC/SP is the work of McGill University.
 > This is an independent project, not affiliated with, endorsed by or supported by McGill.
 > This repository contains **no** MUSIC/SP internal source code. The disk images are those
-> that are distributed by Dave Edward's Sim390 project. Theauthor's own documentation and 
+> that are distributed by Dave Edward's Sim390 project. The author's own documentation and 
 > programs written are written independent of McGill or Sim390.
 
 ---
@@ -41,14 +46,12 @@ This project starts from that release and has four aims:
 - **Research:** learn how a real production mainframe OS was built and generated.
 - **Experimentation:** connect a 1990s system to today's Internet services.
 - **Historical perspective:** keep a little-documented system running and written about.
-- **Education:** document the method so people who know Unix, Windows or MVS can follow it.
+- **Education:** document the method so people who know Unix or Windows can follow it.
 
 The system keeps the name MUSIC/SP but is clearly marked as a modified build: "UM1"
 (User Modified, build 1) appears in every version string, and the sign-on screen carries
 a "User Modified" tagline and a not-an-official-release notice. All McGill copyright
-notices are left intact.
-
-For the full background, see the [Project Overview](docs/MUSIC-SP_UM1_Project_Overview.pdf).
+notices are left intact. UM1 is ErnieTech's ongoing modifications.
 
 ---
 
