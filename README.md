@@ -60,7 +60,7 @@ notices are left intact. UM1 is ErnieTech's ongoing modifications.
 *Last updated: 2026-12-05*
 
 | Area | Status | Why |
-|---|---|
+|---|---|---|
 | Base system (6.2 Demo B + UPD1, UPD2) | ✅ Running | Essential |
 | Rebuilt nucleus with UM1 sign-on screen | ✅ Done | Note UM1 status |
 | Gopher client (REXX) | ✅ Working | Utilized Sim390 TCPIP stack |
