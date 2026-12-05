@@ -1,3 +1,149 @@
-This is the repository with McGill Univer MUSIC/SP  file used in the Instant Mainframe video. Click the releases link just to the right ->
+[README.md](https://github.com/user-attachments/files/35916773/README.md)
+# MUSIC/SP 6.2 UM1
 
-https://youtu.be/HGv5pyOlqts?si=bGaxPwVGc5PELFpN
+**User Modified Multi-User System for Interactive Computing / System Product**
+
+A personal, non-commercial project to restore, clean up and extend McGill University's
+MUSIC/SP mainframe operating system, running under the Sim390 ESA/390 emulator on an
+ordinary Windows PC and used through 3270 terminal sessions.
+
+> **Not an official McGill University release.** MUSIC/SP is the work of McGill University.
+> This is an independent project, not affiliated with, endorsed by or supported by McGill.
+> This repository contains **no** MUSIC/SP code, disk images or nucleus files: only the
+> author's own documentation and programs written from scratch.
+
+---
+
+## Contents
+
+- [About the project](#about-the-project)
+- [Current status](#current-status)
+- [What's in this repository](#whats-in-this-repository)
+- [What's been changed](#whats-been-changed)
+- [Reproducing the work](#reproducing-the-work)
+- [Rights and licensing](#rights-and-licensing)
+- [Acknowledgements](#acknowledgements)
+- [Contact](#contact)
+
+---
+
+## About the project
+
+MUSIC/SP was McGill University's interactive time-sharing system for IBM mainframes,
+developed and maintained for roughly three decades and used by more than 250
+institutions at its peak. A demonstration release (6.2 Demo B), together with the Sim390
+emulator that runs it, was made freely available for personal use by the late Dave
+Edwards of McGill's MUSIC/SP team.
+
+This project starts from that release and has four aims:
+
+- **Research:** learn how a real production mainframe OS was built and generated.
+- **Experimentation:** connect a 1990s system to today's Internet services.
+- **Historical perspective:** keep a little-documented system running and written about.
+- **Education:** document the method so people who know Unix, Windows or MVS can follow it.
+
+The system keeps the name MUSIC/SP but is clearly marked as a modified build: "UM1"
+(User Modified, build 1) appears in every version string, and the sign-on screen carries
+a "User Modified" tagline and a not-an-official-release notice. All McGill copyright
+notices are left intact.
+
+For the full background, see the [Project Overview](docs/MUSIC-SP_UM1_Project_Overview.pdf).
+
+---
+
+## Current status
+
+*Last updated: 2026-12-05*
+
+| Area | Status |
+|---|---|
+| Base system (6.2 Demo B + UPD1, UPD2) | ✅ Running |
+| Rebuilt nucleus with UM1 sign-on screen | ✅ Done |
+| Gopher client (REXX) | ✅ Working |
+| Internet mail: send and receive (REXX + PC relay) | ✅ Working |
+| Dedicated home server, LAN 3270 access | ✅ Done |
+| Rename of remaining text strings to MUSIC/SP UM1 | 🔄 In progress |
+| Mail menu renamed to `EMAIL` | 🔄 In progress |
+| Remove McGill "Challenge" line from sign-on | 📋 Planned |
+| UPD3 / UPD4 | ⏸ On hold (needs FORTG package) |
+
+---
+
+## What's in this repository
+
+```
+docs/        Project overview, change log, procedures
+rexx/        REXX programs written for the project (run on MUSIC/SP)
+gateway/     PC-side mail relay (Python)
+tools/       Helper scripts (logo generator, test stubs)
+```
+
+| Program | Where it runs | What it does |
+|---|---|---|
+| `GOPHER.REX` | MUSIC/SP | Line-mode Gopher client: menus, text, search |
+| `NETMAIL.REX` | MUSIC/SP | Sends Internet mail via the PC relay (SMTP) |
+| `NETFETCH.REX` | MUSIC/SP | Fetches Internet mail into MUSIC's own MAIL (POP3) |
+| `NETCOMP.REX` | MUSIC/SP | Write, reply, send-a-file and status for Internet mail |
+| `mailrelay.py` | Windows PC | Bridges MUSIC/SP to a modern mail service (TLS, auth) |
+
+---
+
+## What's been changed
+
+A summary is below. Every change, with the files touched and how to undo it, is in
+the [Change Log](docs/CHANGELOG.md).
+
+- **Updates:** UPD1 and UPD2 applied; archive checksums verified.
+- **Identity:** version and host strings marked 6.2 UM1; new sign-on logo assembled
+  into a rebuilt nucleus, keeping McGill's block letters.
+- **Cleanup:** McGill DNS, domain and university-only menu items removed or neutralized.
+- **New:** Gopher client and Internet mail, written in REXX.
+
+**Deliberately not changed:** the MUSIC/SP name and logo, all McGill copyright notices,
+internal build settings the system depends on, and the core system itself.
+
+---
+
+## Reproducing the work
+
+Nothing here will run on its own. To follow along you need:
+
+1. The MUSIC/SP 6.2 Demo B release and Sim390 emulator, from existing archives
+   (see the H390-MUSIC group on groups.io).
+2. Updates UPD1 and UPD2.
+3. The procedures in [`docs/`](docs/) for installing commands and rebuilding the nucleus.
+
+---
+
+## Rights and licensing
+
+MUSIC/SP is **not** open-source software. The demo release was shared free of charge
+for personal, non-commercial use. This project respects those terms:
+
+- Nothing is sold, and the modified system is not redistributed.
+- Only the author's own work is published here.
+- If McGill University or any other rights-holder has a concern, please get in touch
+  and material will be removed promptly.
+
+The author's own documents and programs in this repository may be freely copied and
+shared for non-commercial purposes. *(Replace this line with a formal license, e.g.
+CC BY-NC 4.0 for docs and MIT for code, if you decide on one.)*
+
+---
+
+## Acknowledgements
+
+To McGill University and the MUSIC/SP team who built and supported the system; to the
+late Dave Edwards, whose Sim390 emulator and demo release keep MUSIC/SP alive; to Moshix
+for the advice that kept the name where it belongs; and to the H390-MUSIC community.
+
+---
+
+## Contact Me
+
+At ernietech@proton.me
+
+## Contact
+
+Dave, K3DFD · Philadelphia, PA
+Gopher: `gopher://gopher.ernietech.net`
