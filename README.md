@@ -93,16 +93,13 @@ Sim390_17/   Original Sim390_17 and Demo B plus original user/admin guides
 
 ---
 
-## What's been changed
+## Status of UM1 project as of 12/5/2026
 
-A summary is below. Every change, with the files touched and how to undo it, is in
-the [Change Log](docs/CHANGELOG.md).
-
-- **Updates:** UPD1 and UPD2 applied; archive checksums verified.
+- **Updates:** UPD1 and UPD2 are applied; archive checksums verified.
 - **Identity:** version and host strings marked 6.2 UM1; new sign-on logo assembled
   into a rebuilt nucleus, keeping McGill's block letters.
-- **Cleanup:** McGill DNS, domain and university-only menu items removed or neutralized.
-- **New:** Gopher client and Internet mail, written in REXX.
+- **Cleanup:** McGill DNS, domain and university-only menu items being removed - ongoing.
+- **New:** Gopher client and Internet mail, written in REXX. Required [Proton Mail Bridge](https://github.com/ProtonMail/proton-bridge/releases)
 
 **Deliberately not changed:** the MUSIC/SP name and logo, all McGill copyright notices,
 internal build settings the system depends on, and the core system itself.
