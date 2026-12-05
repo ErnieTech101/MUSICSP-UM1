@@ -2,9 +2,9 @@
 # MUSIC/SP 6.2 UM1
 
 > [!NOTE]  
-> This project uses Claude.ai for assistance. Every effort is made to produce independent
-> thought, effort, research and coding but A.I. products are required to make this
-> project work.
+> This project utilizes Claude.ai. Every effort is made to produce independent
+> thought, effort, research and coding but A.I. assistance is used when needed to
+> work through many of the complex aspects of successfully modifying MUSIC/SP.
 
 **User Modified Multi-User System for Interactive Computing / System Product**
 
