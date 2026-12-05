@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35916773/README.md)
-# MUSIC/SP 6.2 UM1
+# MUSIC/SP 6.2 User-Mod UM1
 
 > [!NOTE]  
 > This project utilizes Claude.ai. Every effort is made to produce independent
