@@ -61,80 +61,13 @@ The IBM 3370 (1979) is a **fixed-block architecture (FBA)** disk. Unlike the cou
 - **Block 0** holds the IPL PSW and channel commands that start the boot; **block 1** holds the `VOL1` label; the **VTOC** (volume table of contents) follows.
 - Everything MUSIC/SP has is on this one volume: the nucleus, the catalog, the file index, the User Libraries holding about 2,900 files, the load library, and the paging and swap areas.
 
-<p align="center">
-  <img src="docs/images/dasd-3370-map.svg" alt="Block map of musicxd.vol showing the label and VTOC, nucleus, file index, User Libraries UL01 to UL04, work, page and swap areas, load library and unallocated space" width="900">
-</p>
-
 Because the whole system lives in one file, **backing up the mainframe means copying `musicxd.vol`** while Sim390 is stopped, and recording an MD5 checksum.
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380">
-<defs><pattern id="sd" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.2"/></pattern><filter id="sdglow" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="1000" height="380" rx="12" fill="#050a06"/>
-<g filter="url(#sdglow)">
-<text x="36" y="44" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="18" fill="#44e6e6">DASD 3370 @201  VOLSER MUSICX   musicxd.vol</text>
-<text x="964" y="44" text-anchor="end" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="18" fill="#44e6e6">FBA 512</text>
-<rect x="36" y="84" width="928" height="70" fill="none" stroke="#5c9dff" stroke-width="1.5"/>
-<rect x="36.00" y="84" width="2.00" height="70" fill="#f2f2f2" opacity="0.85" stroke="#050a06" stroke-width="1"/>
-<rect x="36.29" y="84" width="5.70" height="70" fill="#ff5555" opacity="0.85" stroke="#050a06" stroke-width="1"/>
-<rect x="41.99" y="84" width="48.33" height="70" fill="#0f1a12"/>
-<rect x="90.33" y="84" width="22.72" height="70" fill="#ffee55" opacity="0.85" stroke="#050a06" stroke-width="1"/>
-<rect x="113.04" y="84" width="49.01" height="70" fill="#33ff66" opacity="0.85" stroke="#050a06" stroke-width="1"/>
-<text x="137.55" y="124.0" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" font-weight="bold" fill="#050a06">UL01</text>
-<rect x="162.05" y="84" width="202.52" height="70" fill="#5c9dff" opacity="0.85" stroke="#050a06" stroke-width="1"/>
-<text x="263.31" y="124.0" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" font-weight="bold" fill="#050a06">WORK · PAGE · SWAP</text>
-<rect x="364.57" y="84" width="2.00" height="70" fill="#0f1a12"/>
-<rect x="365.34" y="84" width="49.01" height="70" fill="#33ff66" opacity="0.85" stroke="#050a06" stroke-width="1"/>
-<text x="389.85" y="124.0" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" font-weight="bold" fill="#050a06">UL02</text>
-<rect x="414.35" y="84" width="148.48" height="70" fill="#33ff66" opacity="0.85" stroke="#050a06" stroke-width="1"/>
-<text x="488.59" y="124.0" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" font-weight="bold" fill="#050a06">UL03</text>
-<rect x="562.83" y="84" width="96.67" height="70" fill="#ff77dd" opacity="0.85" stroke="#050a06" stroke-width="1"/>
-<text x="611.17" y="124.0" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" font-weight="bold" fill="#050a06">LOADLIB</text>
-<rect x="659.50" y="84" width="241.67" height="70" fill="#44e6e6" opacity="0.85" stroke="#050a06" stroke-width="1"/>
-<text x="780.33" y="124.0" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" font-weight="bold" fill="#050a06">UL04 (empty)</text>
-<rect x="901.17" y="84" width="62.83" height="70" fill="#0f1a12"/>
-<line x1="36.0" y1="154" x2="36.0" y2="162" stroke="#5c9dff"/>
-<text x="36.0" y="180" text-anchor="start" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#5c9dff">0</text>
-<line x1="187.0" y1="154" x2="187.0" y2="162" stroke="#5c9dff"/>
-<text x="187.0" y="180" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#5c9dff">50,000</text>
-<line x1="338.1" y1="154" x2="338.1" y2="162" stroke="#5c9dff"/>
-<text x="338.1" y="180" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#5c9dff">100,000</text>
-<line x1="489.1" y1="154" x2="489.1" y2="162" stroke="#5c9dff"/>
-<text x="489.1" y="180" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#5c9dff">150,000</text>
-<line x1="640.2" y1="154" x2="640.2" y2="162" stroke="#5c9dff"/>
-<text x="640.2" y="180" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#5c9dff">200,000</text>
-<line x1="791.2" y1="154" x2="791.2" y2="162" stroke="#5c9dff"/>
-<text x="791.2" y="180" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#5c9dff">250,000</text>
-<line x1="964.0" y1="154" x2="964.0" y2="162" stroke="#5c9dff"/>
-<text x="964.0" y="180" text-anchor="end" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#5c9dff">307,200</text>
-<text x="500.0" y="202" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#5c9dff">BLOCK NUMBER</text>
-<rect x="36" y="226" width="14" height="14" fill="#f2f2f2" stroke="#5c9dff" stroke-width="0.8"/>
-<text x="58" y="238" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#f2f2f2">IPL record, VOL1 label, VTOC</text>
-<rect x="36" y="254" width="14" height="14" fill="#ff5555" stroke="#5c9dff" stroke-width="0.8"/>
-<text x="58" y="266" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#f2f2f2">Nucleus, DSLIST, catalog</text>
-<rect x="36" y="282" width="14" height="14" fill="#ffee55" stroke="#5c9dff" stroke-width="0.8"/>
-<text x="58" y="294" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#f2f2f2">Code tables, UIDX file index</text>
-<rect x="36" y="310" width="14" height="14" fill="#33ff66" stroke="#5c9dff" stroke-width="0.8"/>
-<text x="58" y="322" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#f2f2f2">User Library (files)</text>
-<rect x="506" y="226" width="14" height="14" fill="#5c9dff" stroke="#5c9dff" stroke-width="0.8"/>
-<text x="528" y="238" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#f2f2f2">Submit/batch/scratch/page/swap</text>
-<rect x="506" y="254" width="14" height="14" fill="#ff77dd" stroke="#5c9dff" stroke-width="0.8"/>
-<text x="528" y="266" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#f2f2f2">Load library</text>
-<rect x="506" y="282" width="14" height="14" fill="#44e6e6" stroke="#5c9dff" stroke-width="0.8"/>
-<text x="528" y="294" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#f2f2f2">Spare User Library</text>
-<rect x="506" y="310" width="14" height="14" fill="#1d2e22" stroke="#5c9dff" stroke-width="0.8"/>
-<text x="528" y="322" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#f2f2f2">Unallocated</text>
-</g>
-<rect width="1000" height="380" rx="12" fill="url(#sd)"/>
-</svg>
 
 ### 3.2 Printer: `printout.txt`
 
 The printer is emulated as a 1403-class line printer, the classic chain printer of the S/360 era. Instead of paper, Sim390 appends each print line to `printout.txt` in the MUSIC/SP folder on the host.
 
 The first character of each record is the **carriage control** character, just as it was on the real printer: `1` skips to a new page, `0` double-spaces, `-` triple-spaces, `+` overprints, and a blank single-spaces. The Windows print spooler is not involved at all; to print on paper, open `printout.txt` and print it from Windows.
-
-<p align="center">
-  <img src="docs/images/printout-greenbar.svg" alt="Greenbar fan-fold paper showing sample printer output, with carriage control characters in column 1" width="900">
-</p>
 
 ### 3.3 Tape: not used
 
@@ -163,10 +96,6 @@ A real installation would have a 3274 control unit with coaxial cable to each te
 
 The host PC is the "mainframe" in this setup. It runs Sim390 (which starts automatically at Windows logon) and holds `musicxd.vol` and `printout.txt`. Other PCs on the same local network connect to it with a TN3270 client:
 
-<p align="center">
-  <img src="docs/images/terminal-network.svg" alt="Network diagram: host PC running Sim390 with built-in console windows and a TN3270 listener on TCP 623, connected through a LAN switch to two remote PCs running wc3270" width="900">
-</p>
-
 To connect from another PC:
 
 ```
@@ -183,6 +112,7 @@ Access is controlled at two points:
 The system is meant for a home LAN. It should not be exposed to the Internet: TN3270 on port 623 is not encrypted.
 
 Each MUSIC/SP userid can be signed on once at a time; a second sign-on with the same userid is refused.
+<img width="900" height="720" alt="image" src="https://github.com/user-attachments/assets/228ac77f-fd66-4b10-a77d-91ef222a843b" />
 
 ---
 
