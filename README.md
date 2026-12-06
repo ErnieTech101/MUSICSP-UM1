@@ -20,8 +20,8 @@ most approachable route to achieving this goal was to restore and extend McGill 
 MUSIC/SP mainframe operating system, running under the Sim390 ESA/390 emulator on an
 ordinary Windows PC and accessed through wc3270 terminal sessions.
 
-WHY I AM DOING THIS
--------------------
+Why do this?
+------------
 
 Enjoyment. MUSIC/SP is one of the few complete mainframe operating systems from its era 
 that an individual can legally obtain and run today. Working with it shows how a real 
@@ -65,7 +65,7 @@ In practical terms:
 
 ---
 
-## About the project
+## About Sim390 and MUSIC/SP
 
 MUSIC/SP was McGill University's interactive time-sharing system for IBM mainframes,
 developed and maintained for roughly three decades and used by more than 250
@@ -99,7 +99,7 @@ notices are left intact. UM1 is ErnieTech's ongoing modifications.
 | Internet mail: send and receive (REXX + PC relay) | ✅ Working | External to McGill Univ |
 | Dedicated home server, LAN 3270 access | ✅ Done | Create sandboxed LAN environment |
 | Rename of remaining text strings to MUSIC/SP UM1 | 🔄 In progress | Note UM1 status |
-| Mail menu renamed to `EMAIL` | 🔄 In progress | Avoid conflict with MAIL |
+| Mail renamed to `EMAIL` | ✅ Done | Avoid conflict with MAIL |
 | Remove McGill "Challenge" line from sign-on | 📋 Planned | Not in McGill Univ Environment |
 | UPD3 / UPD4 | ⏸ On hold (needs FORTG package) | FORTG package not located |
 
