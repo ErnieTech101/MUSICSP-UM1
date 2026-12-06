@@ -7,7 +7,9 @@ This is the setup the project itself runs on. It isn't the only way to do it, bu
 <p align="center">
   <img src="images/host-pc-lan.png" alt="Line drawing of a home LAN: the Sim390 host PC and two workstations connected to a home router, with the router's Internet side marked 'no port forwarding'" width="820">
 </p>
-
+<p align="center"
+  <img src="https://github.com/user-attachments/assets/5a87b923-43ac-454b-a628-9679c80baaab" alt="Line drawing of a home LAN: the Sim390 host PC and two workstations connected to a home router, with the router's Internet side marked 'no port forwarding'" width="820"/>
+/p>
 ---
 
 ## Contents
