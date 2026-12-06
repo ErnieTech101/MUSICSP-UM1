@@ -1,3 +1,5 @@
+<img width="872" height="459" alt="image" src="https://github.com/user-attachments/assets/6123aee1-e6d0-436a-8398-50462d397301" />
+
 [README.md](https://github.com/user-attachments/files/35916773/README.md)
 # MUSIC/SP 6.2 User-Mod UM1
 
