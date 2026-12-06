@@ -29,8 +29,9 @@
 6. [Signing On to MUSIC/SP](#6-signing-on-to-musicsp)
 7. [Keyboard Assignments](#7-keyboard-assignments)
 8. [Deeper Dive](#8-deeper-dive)
-9. [Where to Get More Information](#9-where-to-get-more-information)
-10. [Credits, Copyrights and Conditions of Use](#10-credits-copyrights-and-conditions-of-use)
+9. [Applying the User Mods UM1](#9-usermods).
+10. [Where to Get More Information](#9-where-to-get-more-information)
+11. [Credits, Copyrights and Conditions of Use](#10-credits-copyrights-and-conditions-of-use)
 
 ---
 
@@ -303,7 +304,11 @@ The MUSIC nucleus (see `$gen:nucgen.job`) allows ESA/390 FBA device numbers **20
 
 ---
 
-## 9. Where to Get More Information
+## 9. Applying User Mods
+
+---
+
+## 10. Where to Get More Information
 
 *(Note: these references are quite old.)*
 
@@ -316,7 +321,7 @@ These sites and others have general MUSIC/SP documentation and downloads, includ
 
 ---
 
-## 10. Credits, Copyrights and Conditions of Use
+## 11. Credits, Copyrights and Conditions of Use
 
 - **Sim390** is © Copyright Dave Edwards, 2001–2008. All rights reserved.
 - **MUSIC/SP operating system** is © Copyright McGill University, 1989–2000. Additions and modifications to MUSIC/SP and its components made in 2001 and later, as distributed with the MUSIC/SP Demo system, are © Copyright Dave Edwards, 2001–2008.
