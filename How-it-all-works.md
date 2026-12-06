@@ -1,4 +1,4 @@
-<img width="1000" height="700" alt="system-configuration" src="https://github.com/user-attachments/assets/72c5a043-b37c-4140-83ba-ff4dc4430762" /># Theory of Operation
+# Theory of Operation
 
 This document explains how the MUSIC/SP 6.2 UM1 system works: what the pieces are, how they fit together, and how each one maps to the hardware it stands in for. It is written for people who know PCs, Unix or MVS but have never seen MUSIC/SP running.
 
@@ -27,100 +27,8 @@ Under Sim390, the configuration in `sim390.cfg` sets the machine up:
 - **Devices:** one disk, one printer, eight 3270 display sessions (four local, four remote).
 - **TCP/IP:** no network adapter is emulated. Sim390 gives MUSIC/SP socket services through an emulation of IUCV (VM's Inter-User Communication Vehicle), passed through to the Windows Winsock stack. MUSIC/SP's FTP, HTTP and REXX socket programs all use this path.
 
-![Up<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
-<rect width="1000" height="700" fill="#f3efe3"/>
-<rect x="14" y="14" width="972" height="672" fill="none" stroke="#1b1b1b" stroke-width="1.5"/>
-<rect x="14" y="14" width="972" height="44" fill="#1f4e9c"/>
-<text x="30" y="43" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="bold" fill="#fff" letter-spacing="1.5">FIGURE 1.  SYSTEM CONFIGURATION — MUSIC/SP 6.2 UM1 UNDER SIM390</text>
-<rect x="300" y="86" width="400" height="150" fill="#fff" stroke="#1b1b1b" stroke-width="2.5"/>
-<rect x="300" y="86" width="400" height="30" fill="#1b1b1b"/>
-<text x="500" y="107" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#fff" letter-spacing="1">PROCESSOR COMPLEX  (Sim390)</text>
-<rect x="316" y="126" width="176" height="96" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
-<text x="404.0" y="150" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#1b1b1b">ESA/390 CPU</text>
-<text x="404.0" y="172" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">instruction</text>
-<text x="404.0" y="190" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">interpreter</text>
-<text x="404.0" y="208" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">PSW · GPRs · CRs</text>
-<rect x="508" y="126" width="176" height="96" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
-<text x="596.0" y="150" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#1b1b1b">CENTRAL STORAGE</text>
-<text x="596.0" y="172" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">16 MB</text>
-<text x="596.0" y="190" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">(sim390.cfg)</text>
-<text x="596.0" y="208" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">MUSIC/SP nucleus</text>
-<rect x="770" y="116" width="190" height="90" fill="#eef3fb" stroke="#1b1b1b" stroke-width="2"/>
-<text x="865.0" y="140" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#1b1b1b">TCP/IP SERVICES</text>
-<text x="865.0" y="162" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">IUCV emulation</text>
-<text x="865.0" y="180" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">→ host Winsock</text>
-<line x1="700" y1="161" x2="770" y2="161" stroke="#1b1b1b" stroke-width="2" stroke-dasharray="4 4"/>
-<text x="735" y="152" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" fill="#1b1b1b">IUCV</text>
-<line x1="500" y1="236" x2="500" y2="290" stroke="#1b1b1b" stroke-width="4"/>
-<rect x="90" y="282" width="820" height="16" fill="#1b1b1b"/>
-<text x="500" y="295" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#f3efe3" letter-spacing="2">CHANNEL SUBSYSTEM · CCW CHANNEL PROGRAMS</text>
-<line x1="170" y1="298" x2="170" y2="340" stroke="#1b1b1b" stroke-width="3"/>
-<line x1="390" y1="298" x2="390" y2="340" stroke="#1b1b1b" stroke-width="3"/>
-<line x1="610" y1="298" x2="610" y2="340" stroke="#1b1b1b" stroke-width="3"/>
-<line x1="830" y1="298" x2="830" y2="340" stroke="#1b1b1b" stroke-width="3" stroke-dasharray="6 5"/>
-<rect x="85" y="340" width="170" height="62" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
-<text x="170.0" y="364" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#1b1b1b">3370 DASD</text>
-<text x="170.0" y="386" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">FBA · 512-byte blocks</text>
-<rect x="120" y="416" width="100" height="120" rx="4" fill="#d9d4c4" stroke="#1b1b1b" stroke-width="2"/>
-<ellipse cx="170" cy="436" rx="38" ry="7" fill="#9aa3ad" stroke="#1b1b1b" stroke-width="1.2"/>
-<ellipse cx="170" cy="454" rx="38" ry="7" fill="#9aa3ad" stroke="#1b1b1b" stroke-width="1.2"/>
-<ellipse cx="170" cy="472" rx="38" ry="7" fill="#9aa3ad" stroke="#1b1b1b" stroke-width="1.2"/>
-<ellipse cx="170" cy="490" rx="38" ry="7" fill="#9aa3ad" stroke="#1b1b1b" stroke-width="1.2"/>
-<ellipse cx="170" cy="508" rx="38" ry="7" fill="#9aa3ad" stroke="#1b1b1b" stroke-width="1.2"/>
-<line x1="170" y1="430" x2="170" y2="514" stroke="#1b1b1b" stroke-width="2"/>
-<text x="170" y="560" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="14" font-weight="bold" fill="#1f4e9c">ADDR 201 · IPL</text>
-<text x="170" y="580" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">musicxd.vol</text>
-<text x="170" y="598" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="12" fill="#1b1b1b">307,200 blocks · 150 MB</text>
-<rect x="305" y="340" width="170" height="62" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
-<text x="390.0" y="364" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#1b1b1b">1403 PRINTER</text>
-<text x="390.0" y="386" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">line printer</text>
-<rect x="330" y="430" width="120" height="70" rx="4" fill="#d9d4c4" stroke="#1b1b1b" stroke-width="2"/>
-<rect x="345" y="416" width="90" height="22" fill="#fff" stroke="#1b1b1b" stroke-width="1.2"/>
-<rect x="345" y="503" width="90" height="6" fill="#bfe3c4"/>
-<rect x="345" y="515" width="90" height="6" fill="#bfe3c4"/>
-<rect x="345" y="527" width="90" height="6" fill="#bfe3c4"/>
-<rect x="345" y="500" width="90" height="36" fill="none" stroke="#1b1b1b" stroke-width="1.2"/>
-<text x="390" y="560" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="14" font-weight="bold" fill="#1f4e9c">SYSOUT</text>
-<text x="390" y="580" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">printout.txt</text>
-<text x="390" y="598" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="12" fill="#1b1b1b">plain text on host</text>
-<rect x="525" y="340" width="170" height="62" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
-<text x="610.0" y="364" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#1b1b1b">3270 DISPLAY CTL</text>
-<text x="610.0" y="386" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">emulated control unit</text>
-<rect x="535" y="420" width="70" height="52" rx="4" fill="#3a3d40" stroke="#1b1b1b" stroke-width="1.5"/>
-<rect x="541" y="426" width="58" height="38" rx="2" fill="#050a06"/>
-<rect x="546" y="432" width="40" height="3" fill="#33ff66"/>
-<rect x="546" y="441" width="32" height="3" fill="#33ff66"/>
-<rect x="546" y="450" width="24" height="3" fill="#33ff66"/>
-<rect x="531" y="474" width="78" height="10" rx="2" fill="#6c7075" stroke="#1b1b1b" stroke-width="1"/>
-<text x="570" y="502" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">LOCAL ×4</text>
-<rect x="617" y="420" width="70" height="52" rx="4" fill="#3a3d40" stroke="#1b1b1b" stroke-width="1.5"/>
-<rect x="623" y="426" width="58" height="38" rx="2" fill="#050a06"/>
-<rect x="628" y="432" width="40" height="3" fill="#33ff66"/>
-<rect x="628" y="441" width="32" height="3" fill="#33ff66"/>
-<rect x="628" y="450" width="24" height="3" fill="#33ff66"/>
-<rect x="613" y="474" width="78" height="10" rx="2" fill="#6c7075" stroke="#1b1b1b" stroke-width="1"/>
-<text x="652" y="502" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">TN3270 ×4</text>
-<text x="610" y="560" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="14" font-weight="bold" fill="#1f4e9c">3278 / 3279</text>
-<text x="610" y="580" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">Sim390 windows +</text>
-<text x="610" y="598" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="12" fill="#1b1b1b">tn3270 on TCP 623</text>
-<rect x="745" y="340" width="170" height="62" fill="#ebe7da" stroke="#1b1b1b" stroke-width="2" stroke-dasharray="7 5"/>
-<text x="830.0" y="364" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#777">MAGNETIC TAPE</text>
-<text x="830.0" y="386" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">3420-class</text>
-<rect x="780" y="416" width="100" height="120" rx="4" fill="#ebe7da" stroke="#888" stroke-width="2" stroke-dasharray="6 5"/>
-<circle cx="830" cy="450" r="20" fill="none" stroke="#999" stroke-width="2"/>
-<circle cx="830" cy="450" r="6" fill="#999"/>
-<circle cx="830" cy="500" r="20" fill="none" stroke="#999" stroke-width="2"/>
-<circle cx="830" cy="500" r="6" fill="#999"/>
-<line x1="770" y1="410" x2="890" y2="542" stroke="#ff5555" stroke-width="4"/>
-<line x1="890" y1="410" x2="770" y2="542" stroke="#ff5555" stroke-width="4"/>
-<text x="830" y="560" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="14" font-weight="bold" fill="#b22">NOT CONFIGURED</text>
-<text x="830" y="580" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="13" fill="#1b1b1b">backups = copy of</text>
-<text x="830" y="598" text-anchor="middle" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="12" fill="#1b1b1b">musicxd.vol + MD5</text>
-<rect x="40" y="622" width="920" height="40" fill="#1f4e9c"/>
-<text x="500" y="648" text-anchor="middle" font-family="'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#fff" letter-spacing="1.5">HOST:  WINDOWS PC (x86-64)  ·  Sim390_17.exe  ·  C:\MUSIC_SP</text>
-</svg>
-loading system-configuration.svg…]()
 
+<img width="1000" height="700" alt="system-configuration" src="https://github.com/user-attachments/assets/72c5a043-b37c-4140-83ba-ff4dc4430762" />
 
 ---
 
