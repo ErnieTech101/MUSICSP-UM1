@@ -1,4 +1,3 @@
-<img width="1000" height="380" alt="dasd-3370-map" src="https://github.com/user-attachments/assets/8c69693c-bcd3-4b5b-88f3-b8449b99b15c" />
 # Theory of Operation
 
 This document explains how the MUSIC/SP 6.2 UM1 system works: what the pieces are, how they fit together, and how each one maps to the hardware it stands in for. It is written for people who know PCs, Unix or MVS but have never seen MUSIC/SP running.
@@ -27,9 +26,7 @@ Under Sim390, the configuration in `sim390.cfg` sets the machine up:
 - **IPL device:** address `201`, booted automatically when Sim390 starts.
 - **Devices:** one disk, one printer, eight 3270 display sessions (four local, four remote).
 - **TCP/IP:** no network adapter is emulated. Sim390 gives MUSIC/SP socket services through an emulation of IUCV (VM's Inter-User Communication Vehicle), passed through to the Windows Winsock stack. MUSIC/SP's FTP, HTTP and REXX socket programs all use this path.
-
-
-<img width="1000" height="700" alt="system-configuration" src="https://github.com/user-attachments/assets/72c5a043-b37c-4140-83ba-ff4dc4430762" />
+<img width="900" height="750" alt="image" src="https://github.com/user-attachments/assets/fc99860b-0270-41bc-bc80-3a8f0c729e1f" />
 
 ---
 
