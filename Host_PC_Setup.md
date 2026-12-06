@@ -4,7 +4,7 @@ How to set up a Windows 10 or 11 PC as a dedicated **Sim390 host** for **MUSIC/S
 
 This is the setup the project itself runs on. It isn't the only way to do it, but every step here has been tried on a real machine.
 
-<img src="https://github.com/user-attachments/assets/5a87b923-43ac-454b-a628-9679c80baaab" alt="Line drawing of a home LAN: the Sim390 host PC and two workstations connected to a home router, with the router's Internet side marked 'no port forwarding'" width="820"/>
+<img src="https://github.com/user-attachments/assets/5a87b923-43ac-454b-a628-9679c80baaab" alt="Line drawing of a home LAN: the Sim390 host PC and two workstations connected to a home router, with the router's Internet side marked 'no port forwarding'" width="900"/>
 
 ---
 
