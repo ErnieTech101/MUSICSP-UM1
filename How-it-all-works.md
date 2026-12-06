@@ -1,4 +1,26 @@
-<p align="center">
+<img width="1000" height="350" alt="banner-3279" src="https://github.com/user-attachments/assets/5c28be27-da2d-4243-8930-76b5251d23d1" />
+<p align="center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" width="1000" height="350">
+<defs><pattern id="sl" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.25"/></pattern><filter id="slglow" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="0" y="0" width="1000" height="350" rx="18" fill="#3a3d40"/>
+<rect x="10" y="10" width="980" height="330" rx="12" fill="#2a2c2e"/>
+<rect x="28" y="24" width="944" height="302" rx="10" fill="#050a06"/>
+<g font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="17" filter="url(#slglow)">
+<text x="48.0" y="56" fill="#44e6e6" font-size="17" font-weight="normal" xml:space="preserve">MUSIC/SP 6.2 UM1</text>
+<text x="680.4" y="56" fill="#44e6e6" font-size="17" font-weight="normal" xml:space="preserve">SIM390   ESA/390</text>
+<text x="48.0" y="80" fill="#5c9dff" font-size="17" font-weight="normal" xml:space="preserve">------------------------------------------------------------------------------</text>
+<text x="48" y="122" fill="#33ff66" font-size="40" font-weight="bold" letter-spacing="3">THEORY OF OPERATION</text>
+<text x="48.0" y="156.8" fill="#f2f2f2" font-size="17" font-weight="normal" xml:space="preserve">An IBM ESA/390 mainframe, its operating system and its</text>
+<text x="48.0" y="180.8" fill="#f2f2f2" font-size="17" font-weight="normal" xml:space="preserve">peripherals, all running in software on one Windows PC.</text>
+<text x="48.0" y="204.8" fill="#5c9dff" font-size="17" font-weight="normal" xml:space="preserve">------------------------------------------------------------------------------</text>
+<text x="48.0" y="228.8" fill="#ffee55" font-size="17" font-weight="normal" xml:space="preserve">CPU ESA/390   STOR 16M   DASD 3370 @201   PRT printout.txt</text>
+<text x="48.0" y="252.8" fill="#33ff66" font-size="17" font-weight="normal" xml:space="preserve">READY</text>
+<rect x="109.2" y="237.8" width="10.2" height="18" fill="#33ff66"/>
+</g>
+<line x1="44" y1="300" x2="956" y2="300" stroke="#5c9dff" stroke-width="1"/>
+<text x="48" y="318" font-family="'IBM Plex Mono','Courier New',Courier,'DejaVu Sans Mono',monospace" font-size="14" fill="#5c9dff" xml:space="preserve">4B      MW            3279-4  43x80                          623   001/001</text>
+<rect x="28" y="24" width="944" height="302" rx="10" fill="url(#sl)"/>
+</svg>
+
   <img src="docs/images/banner-3279.svg" alt="3279 terminal screen reading MUSIC/SP 6.2 UM1, Theory of Operation" width="900">
 </p>
 
