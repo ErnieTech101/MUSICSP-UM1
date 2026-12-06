@@ -10,9 +10,39 @@
 
 **User Modified Multi-User System for Interactive Computing / System Product**
 
-A personal, non-commercial project to restore and extend McGill University's
+This project's goal is creating a small, working, single-user mainframe operaing system
+environment that talks to today's Internet, while keeping the look, feel and programming
+model of a 1990s IBM mainframe time-sharing system. 
+
+After extensive exploration of the freely-available mainframe OSs that could be used as
+a personal, non-commercial way to learn about mainframes, I determined the easiest and
+most approachable route to achieving this goal was to restore and extend McGill University's
 MUSIC/SP mainframe operating system, running under the Sim390 ESA/390 emulator on an
 ordinary Windows PC and accessed through wc3270 terminal sessions.
+
+WHY I AM DOING THIS
+-------------------
+
+Enjoyment. MUSIC/SP is one of the few complete mainframe operating systems from its era 
+that an individual can legally obtain and run today. Working with it shows how a real 
+production system was put together: how the nucleus is generated, how terminal I/O and carriage
+control work, and how TCP/IP was grafted onto an operating system designed before the Internet.
+
+Experimentation. The interesting question is not only how the system worked, but what it can 
+still be made to do. Getting a REXX program on an emulated S/390 to fetch a Gopher menu from a 
+server on the other side of the world, or to send mail through a modern encrypted mail
+service, is a direct test of how well the original design has aged.
+
+Historical perspective. MUSIC/SP served over 250 universities, colleges and school districts 
+at its peak in the late 1980s. Many students had their first contact with interactive computing 
+on it. Almost nothing about it survives online, and the people who built it are fewer every year. 
+Running, using and writing about the system is a small contribution to keeping that history alive.
+
+Education. The project is documented so that others, particularly people who know Unix, Windows 
+or MVS but have never touched MUSIC/SP, can follow the reasoning and the method. The change log, 
+procedures and lessons learned are part of the output, not an afterthought.
+
+In practical terms:
 
 > **Not an official McGill University release.** MUSIC/SP is the work of McGill University.
 > This is an independent project, not affiliated with, endorsed by or supported by McGill.
