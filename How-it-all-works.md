@@ -112,7 +112,7 @@ Access is controlled at two points:
 The system is meant for a home LAN. It should not be exposed to the Internet: TN3270 on port 623 is not encrypted.
 
 Each MUSIC/SP userid can be signed on once at a time; a second sign-on with the same userid is refused.
-<img width="940" height="750" alt="image" src="https://github.com/user-attachments/assets/228ac77f-fd66-4b10-a77d-91ef222a843b" />
+<img width="940" height="710" alt="image" src="https://github.com/user-attachments/assets/228ac77f-fd66-4b10-a77d-91ef222a843b" />
 
 ---
 
