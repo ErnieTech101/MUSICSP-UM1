@@ -52,9 +52,7 @@ If you know MVS and TSO/ISPF, this is exactly the same; MUSIC/SP was designed fo
 
 wc3270 can only connect if three things on the host let it through. Think of them as three gates, each with its own way of failing:
 
-<p align="center">
-  <img src="images/wc3270-connection-path.png" alt="Line drawing: a workstation running wc3270 connects on TCP 623 to the Sim390 host, passing through gate 1 (Windows Firewall), gate 2 (the Sim390 listener on remote3270port 623) and gate 3 (the remote3270filter lines) before reaching a remote 3270 slot 0F4 to 0F7 and the MUSIC/SP sign-on" width="900">
-</p>
+<img width="1000" alt="wc3270-connection-path" src="https://github.com/user-attachments/assets/9f3c3f42-07ce-4073-a36d-c4ca43157952" />
 
 ### Gate 1: Windows Firewall on the host
 
@@ -359,9 +357,7 @@ On a 3270 every key is one of two kinds:
 
 PF keys are the 3270's version of the PC's function keys, and in fact they came first. IBM's terminals of the 1970s had 12 and later **24 PF keys**, in two rows above the typewriter keys. A PC keyboard has only 12, so every 3270 emulator plays the same trick: **F1-F12 are PF1-PF12, and Shift+F1-F12 are PF13-PF24.**
 
-<p align="center">
-  <img src="images/wc3270-keyboards.png" alt="Line drawing comparing a 3270-style keyboard, with PF1-PF24 in two rows and PA1, PA2, Clear and SysReq keys, to a PC keyboard where F1-F12 give PF1-PF12 and Shift gives PF13-PF24" width="900">
-</p>
+<img width="1000" alt="wc3270-keyboards" src="https://github.com/user-attachments/assets/982f0004-016f-4006-b0cb-ddd56c985bdf" />
 
 The difference from a PC is that **a PF key has no fixed meaning**. F1 on a PC is almost always Help because Windows says so; PF1 is whatever the host program decides. IBM's own programs settled on a convention that most mainframe software follows:
 
