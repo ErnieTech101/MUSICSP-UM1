@@ -69,6 +69,9 @@ The printer is emulated as a 1403-class line printer, the classic chain printer 
 
 The first character of each record is the **carriage control** character, just as it was on the real printer: `1` skips to a new page, `0` double-spaces, `-` triple-spaces, `+` overprints, and a blank single-spaces. The Windows print spooler is not involved at all; to print on paper, open `printout.txt` and print it from Windows.
 
+<img width="920" height="400" alt="image" src="https://github.com/user-attachments/assets/4a746f3d-50b7-4569-86ce-c9c2b5792088" />
+
+
 ### 3.3 Tape: not used
 
 A real S/370 or S/390 installation always had tape drives, usually several: they were used for backups, for distributing software, for moving data between sites, and for archiving. **This system has no tape drive.** Their jobs are done differently:
