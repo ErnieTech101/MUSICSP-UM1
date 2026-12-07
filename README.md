@@ -124,7 +124,7 @@ You'll find the original Sim390_17 & MUSIC/SP distribution as provided by Dave E
 has none of the UM1 modifications applied and can be used as it was released. Look in the Releases section.
 
 MUSICSP-UM1.zip is the initial release of UserMod 1, which this Github repo is geared towards. Subsequent mods will be
-in the Releases section are to applied to UM1, not the origininal MUSIC/SP.
+in the Releases section are to applied to UM1, not the original MUSIC/SP.
 
 Lots of tutorials, detailed instructions for use & administration of UM1. Much of which applies to the original version.
 
