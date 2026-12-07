@@ -10,15 +10,25 @@
 
 **User Modified Multi-User System for Interactive Computing / System Product**
 
-This project's goal is creating a small, working, single-user mainframe operaing system
+This project's goal is to create a small, working, single-user mainframe operaing system
 environment that talks to today's Internet, while keeping the look, feel and programming
 model of a 1990s IBM mainframe time-sharing system. 
 
 After extensive exploration of the freely-available mainframe OSs that could be used as
 a personal, non-commercial way to learn about mainframes, I determined the easiest and
 most approachable route to achieving this goal was to restore and extend McGill University's
-MUSIC/SP mainframe operating system, running under the Sim390 ESA/390 emulator on an
+terminated MUSIC/SP mainframe operating system, running under the Sim390 ESA/390 emulator on an
 ordinary Windows PC and accessed through wc3270 terminal sessions.
+
+MUSIC/SP is not public domain; it is an unsupported IBM mainframe operating system 
+originally developed at McGill University and later adopted as an IBM product. While no active 
+copyright holder maintains it, McGill University allowed a subset 'demo' version of it to be
+available for educational for personal, non‑commercial use. This project builds upon that demo.
+
+There is no stated prohibition against modification of MUSIC/SP panels and menus for customization 
+and learning purposes nor is there a restriction on development of new features and programs 
+using available language compilers and interpreters. No actual change to the MUSIC/SP system 
+code has been performed as part of this project.
 
 Why do this?
 ------------
