@@ -126,21 +126,18 @@ notices are left intact. UM1 is ErnieTech's ongoing modifications.
 
 ## What's in this repository
 
-```
-docs/        Project overview, change log, procedures
-rexx/        REXX programs written for the project (run on MUSIC/SP)
-gateway/     PC-side mail relay (Python)
-tools/       Helper scripts (logo generator, test stubs)
-Sim390_17/   Original Sim390_17 and Demo B plus original user/admin guides
-```
+You'll find the original Sim390_17 & MUSIC/SP distribution as provided by Dave Edwards back in the mid-2000's. This distro
+has none of the UM1 modifications applied and can be used as it was released. Look in the Releases section.
 
-| Program | Where it runs | What it does |
-|---|---|---|
-| `GOPHER.REX` | MUSIC/SP | Line-mode Gopher client: menus, text, search |
-| `NETMAIL.REX` | MUSIC/SP | Sends Internet mail via the PC relay (SMTP) |
-| `NETFETCH.REX` | MUSIC/SP | Fetches Internet mail into MUSIC's own MAIL (POP3) |
-| `NETCOMP.REX` | MUSIC/SP | Write, reply, send-a-file and status for Internet mail |
-| `mailrelay.py` | Windows PC | Bridges MUSIC/SP to a modern mail service (TLS, auth) |
+MUSICSP-UM1.zip is the initial release of UserMod 1, which this Github repo is geared towards. Subsequent mods will be
+in the Releases section are to applied to UM1, not the origininal MUSIC/SP.
+
+Lots of tutorials, detailed instructions for use & administration of UM1. Much of which applies to the original version.
+
+Technical information on how MUSIC/SP works, the internal mapping of the musicxd.vol file, the TCP/IP features of Sim390,
+3270 emulation and Windows hosting of Sim390.
+
+A complete source of MUSIC/SP knowledge and quite a bit of IBM S-series 'Heavy Iron' mainframe information as well
 
 ---
 
