@@ -1,3 +1,4 @@
+
 # MUSIC/SP Explained
 
 A guide to **MUSIC/SP 6.2**, the IBM mainframe operating system at the heart of **MUSIC/SP 6.2 UM1**: what kind of operating system it is, why it feels so different from MVS, how its disk, printer and other devices are emulated, and how its own file system, the **Save Library**, is organized.
@@ -6,10 +7,7 @@ It is written for people who know IBM mainframes, particularly MVS, but have nev
 
 **Sources:** the McGill manuals in the project's reference folder (*User's Reference Guide*, *Guide for New Users* and *Administrator's Reference*, April 1996 editions), the Sim390 help file, this project's own read-only analysis of `musicxd.vol`, its nucleus build listing and `sim390.cfg`, and a few public references listed at the end. A statement marked ***Inferred*** is this project's own reading or comparison, not something a manual or file says outright.
 
-<p align="center">
-  <img src="images/music-sp-peripherals.png" alt="Line drawing of the virtual peripherals: an ESA/390 CPU and MUSIC/SP nucleus on a channel, with an IBM 2540 card reader at 00C, IBM 1403 line printer at 00E, IBM 1052 console at 00F, IBM 3370 FBA DASD at 201 and IBM 3270 displays at 0F0 to 0F7, each mapped by a dashed line to what really backs it on the Windows PC: a reader file, printout.txt, the console window, musicxd.vol, and Sim390 windows plus TN3270" width="820">
-</p>
-
+<img width="1000" alt="music-sp-peripherals" src="https://github.com/user-attachments/assets/a1f35985-6cc8-40d7-8a34-74fdadbd0e33" />
 **Companion guides in this folder:**
 
 - [All About Sim390](All%20About%20Sim390.md): the emulator that MUSIC/SP runs on.
@@ -105,9 +103,7 @@ MUSIC/SP includes an **MVS emulator** that intercepts MVS SVCs, so many programs
 
 ## 3. A personal, interactive system, not MVS
 
-<p align="center">
-  <img src="images/music-sp-vs-mvs.png" alt="Two flowcharts side by side. MVS with TSO: user at a 3270, write the JCL, submit to JES2, initiator runs the job in its own address space, SYSOUT held on the spool. MUSIC/SP: user at a 3270 at the *Go prompt, type the file name, a /LOAD line picks the processor, a timeslice in the user region compiles links and runs, and the answer comes back to the screen" width="820">
-</p>
+<img width="1000" alt="music-sp-vs-mvs" src="https://github.com/user-attachments/assets/b07bb350-ca0a-459d-87f9-f68e511edfc5" />
 
 MVS is, at heart, a batch operating system: work is described in JCL, queued on a spool, run by initiators and printed. TSO lets you use it from a terminal, but the machine underneath is organized around jobs.
 
