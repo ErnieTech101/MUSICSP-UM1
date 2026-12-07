@@ -24,7 +24,8 @@ ordinary Windows PC and accessed through wc3270 terminal sessions.
 MUSIC/SP is not public domain; it is an unsupported IBM mainframe operating system 
 originally developed at McGill University and later adopted as an IBM product. While no active 
 copyright holder maintains it, McGill University allowed a subset 'demo' version of it to be
-available for educational for personal, non‑commercial use. This project builds upon that demo.
+available for educational for personal, non‑commercial use. This project builds upon that 
+fully-functional 'demo'.
 
 There is no stated prohibition against modification of MUSIC/SP panels and menus for customization 
 and learning purposes nor is there a restriction on development of new features and programs 
