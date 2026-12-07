@@ -71,19 +71,6 @@ In practical terms:
 
 ---
 
-## Contents
-
-- [About the project](#about-the-project)
-- [Current status](#current-status)
-- [What's in this repository](#whats-in-this-repository)
-- [What's been changed](#whats-been-changed)
-- [Reproducing the work](#reproducing-the-work)
-- [Rights and licensing](#rights-and-licensing)
-- [Acknowledgements](#acknowledgements)
-- [Contact](#contact)
-
----
-
 ## About Sim390 and MUSIC/SP
 
 MUSIC/SP was McGill University's interactive time-sharing system for IBM mainframes,
@@ -105,7 +92,14 @@ a "User Modified" tagline and a not-an-official-release notice. All McGill copyr
 notices are left intact. UM1 is ErnieTech's ongoing modifications.
 
 ---
+## Get MUSIC/SP UM1
 
+1. Go to the Releases section and download Sim390 MUSICSP-UM1.zip
+2. Unzip the file into C:\Sim390
+3. Read the Getting_Stared.txt file
+4. Come back to this Github page and find all you need to run your personal mainframe!
+
+---
 ## Current status
 
 *Last updated: 2026-12-05*
@@ -151,17 +145,6 @@ A complete source of MUSIC/SP knowledge and quite a bit of IBM S-series 'Heavy I
 
 **Deliberately not changed:** the MUSIC/SP name and logo, all McGill copyright notices,
 internal build settings the system depends on, and the core system itself.
-
----
-
-## Reproducing the work
-
-Nothing here will run on its own. To follow along you need:
-
-1. The MUSIC/SP 6.2 Demo B release and Sim390 emulator, from existing archives
-   (see the H390-MUSIC group on groups.io).
-2. Updates UPD1 and UPD2.
-3. The procedures in [`docs/`](docs/) for installing commands and rebuilding the nucleus.
 
 ---
 
