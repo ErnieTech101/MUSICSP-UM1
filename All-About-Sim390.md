@@ -4,9 +4,8 @@ A readable guide to **Sim390 version 1.7**, Dave Edwards' ESA/390 mainframe emul
 
 **Source:** this guide is a reworked edition of the *Sim390 - Help* file that ships with the emulator (`sim390_help.htm`, Sim390 version 1.7, Feb. 25, 2008). The content is Dave Edwards'; the layout, tables and a few clarifying notes are new. Notes added by this project are marked with a ⚠️ or set off as *Project note*. The help file's old References section is left out, because its links (GeoCities, Yahoo Groups and McGill staff pages) are long gone.
 
-<p align="center">
-  <img src="images/sim390-inside.png" alt="Line drawing of a Windows PC running Sim390: the Control, Operator console and local 3270 windows on the left, the ESA/390 machine with CPU, main storage, subchannel table and MUSIC/SP in the middle, Windows files for disk, printer and reader on the right, and a tn3270 client on another PC connecting over TCP" width="820">
-</p>
+<img width="1000" alt="sim390-inside" src="https://github.com/user-attachments/assets/8fca365e-d264-42e4-9815-99b7920d379c" />
+
 
 **Companion guides in this folder:**
 
