@@ -32,6 +32,13 @@ and learning purposes nor is there a restriction on development of new features 
 using available language compilers and interpreters. No actual change to the MUSIC/SP system 
 code has been performed as part of this project.
 
+What exactly is the UM1 version of MUSIC/SP?
+--------------------------------------------
+User Mod 1 is a fork of the original MUSIC/SP Demo from Dave Edwards with the initail UM1 mods, 
+customizations and new functionality installed. As additional modifications, programs and
+improvements are developed, they'll be released with detailed instructions for application to
+UM1 rather than releasing an entire new musicxd.vol file.
+
 Why do this?
 ------------
 
