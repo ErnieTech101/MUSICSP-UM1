@@ -330,9 +330,7 @@ The `makpubl` step matters. A private copy gives **`ERR04 File not accessible`**
 
 ## 8. Privileges and /VIP ON
 
-<p align="center">
-  <img src="images/vip-switch.png" alt="Line drawing. Left: a staircase of six boxes rising to the right, labelled ordinary user (own files plus shared and public files of others), SUPV (files of userids starting with the same two letters), LSCAN (may read anyone's private files and run most utilities), FILES (may create, read, change and delete any file or UDS), CODES (may run CODUPD to manage userids), and at the top VIP (anything: any disk block, any storage, any utility). Right: a round key switch with OFF and ON positions, captioned /VIP ON and /VIP OFF, with notes that having VIP only lets you ask for it, every terminal session starts with VIP off, and $000 holds every privilege" width="900">
-</p>
+<img width="1660" height="1000" alt="vip-switch" src="https://github.com/user-attachments/assets/7f4280b5-4238-4447-9341-25e004b5da4b" />
 
 Attributes protect files from ordinary users. **Privileges** are set on a userid by the administrator (with `CODUPD`, or the ADMIN menus) and let that userid step over the attributes. The ones that matter for files, from the Administrator's Reference, in rough order of power:
 
