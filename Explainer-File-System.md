@@ -69,9 +69,7 @@ The manual is blunt about UDS: it "does not offer the same performance, data com
 
 ## 3. Userids, subcodes and ownership ids
 
-<p align="center">
-  <img src="images/file-names.png" alt="Line drawing in three parts. Top: the name DAVE:C100\NOTES in large letters, bracketed into ownership id (userid minus any subcode), the colon that separates owner from name, an optional directory set with CD, and the file name of 1 to 17 characters; below it, system examples $TCP:NETMAIL, $GEN:NUCGEN.JOB and $000:LOGO.S. Middle: the sign-on userid CCGW000 bracketed into ownership id CCGW and subcode 000, with notes that files belong to the userid without the subcode. Bottom: five boxes of prefixes that steer the search: OWNER:NAME, backslash NAME, *COM:NAME, *USR:NAME and @NAME" width="900">
-</p>
+<img width="1000" alt="file-names" src="https://github.com/user-attachments/assets/1ec2ed42-14ce-4c36-a11c-981f1c379175" />
 
 ### Userid and subcode
 
