@@ -8,9 +8,8 @@ Everything here assumes the setup in the companion guides: MUSIC/SP under Sim390
 
 **Source:** the `.txt` notes that Dave Edwards shipped with each package (`upd1.txt` to `upd4.txt`, `fortg.txt`, `watbol.txt`, `assist.txt`), plus this project's own change log. A statement marked ***Inferred*** is this project's own reading or comparison, not something the notes say outright.
 
-<p align="center">
-  <img src="images/apply-mfarc.png" alt="Line drawing of the update flow: 1 on the PC, unzip, read the .txt, check the MD5 and back up; 2 FTP to MUSIC/SP on port 621 in binary with RECFM FC and LRECL 80; 3 on MUSIC/SP, CHECKSUM must match the .txt; then a question, self-restoring? Yes leads to 4A, type the archive name at *Go and answer yes; No leads to 4B, write and run an MFREST job; both lead to 5, re-IPL, SYSDATE, check the sign-on logo, purge the archive and back up" width="900">
-</p>
+<img width="1000" alt="apply-mfarc" src="https://github.com/user-attachments/assets/d2d5f2d8-1ce3-49f0-9e12-e928f6a58faa" />
+
 
 **Companion guides in this folder:**
 
