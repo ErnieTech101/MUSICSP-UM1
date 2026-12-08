@@ -1,3 +1,4 @@
+
 # Explainer: The MUSIC/SP File System and I/O
 
 How **MUSIC/SP 6.2 UM1** stores your files, how they are named, who is allowed to touch them, and how programs read and write them. It covers the everyday file commands, the difference between ordinary **Save Library files** and **User Data Sets (UDS)**, what userids like `$000` and `$TCP` mean in a file name, and how access control and the **`/VIP ON`** switch work.
@@ -6,10 +7,7 @@ It is deliberately selective. The manuals spend about 130 pages on this; what fo
 
 **Sources:** McGill University, *MUSIC/SP User's Reference Guide* (April 1996), Chapter 4, *File System and I/O Interface*, plus the file commands of Chapter 5 and the `/FILE` statements of Chapter 6; and the *MUSIC/SP Administrator's Reference* (April 1998) for privileges, `/VIP` and the system userids. A few practical notes come from this project's own change log. A statement marked ***Inferred*** is this project's own reading or comparison, not something the manuals say outright.
 
-<p align="center">
-  <img src="images/file-systems.png" alt="Line drawing of two large boxes. Left: the Save Library, where almost everything lives, with owner:name naming, up to 17 characters, compressed storage in 2 KB units from one shared pool, and access attributes PRIV, SHR, PUBL, XO, APPO and WRITE; a small stack of file cards. Right: User Data Sets, OS-style data sets kept for compatibility, named by data set name and volume, found through the VTOC, uncompressed 512-byte blocks, and guarded by one character in the name; a small disk pack. Arrows lead from both to one box: both live on the same emulated disk, musicxd.vol, an IBM 3370 FBA DASD at address 201" width="900">
-</p>
-
+<img width="1000" alt="file-systems" src="https://github.com/user-attachments/assets/36071478-a500-4c7f-838c-188fa8815a06" />
 **Companion guides in this folder:**
 
 - [MUSIC/SP Explained](MUSIC_SP_Explained.md): what MUSIC/SP is, and how the Save Library sits on `musicxd.vol`. This guide picks up where its section 6 stops.
