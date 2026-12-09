@@ -29,8 +29,9 @@ fully-functional 'demo'.
 
 There is no stated prohibition against modification of MUSIC/SP panels and menus for customization 
 and learning purposes nor is there a restriction on development of new features and programs 
-using available language compilers and interpreters. No actual change to the MUSIC/SP system 
-code has been performed as part of this project.
+using available language compilers and interpreters. Changes to the MUSIC/SP nucleus - better 
+known as its kernel is to incorporate updates, enhancements and add capabities. The source code 
+has been left intact.
 
 What exactly is the UM1 version of MUSIC/SP?
 --------------------------------------------
