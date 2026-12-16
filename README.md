@@ -103,7 +103,7 @@ notices are left intact. UM1 is ErnieTech's ongoing modifications.
 ---
 ## Current status
 
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-15*
 
 | Area | Status | Why |
 |---|---|---|
