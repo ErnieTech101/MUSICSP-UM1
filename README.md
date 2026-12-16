@@ -114,8 +114,7 @@ notices are left intact. UM1 is ErnieTech's ongoing modifications.
 | Dedicated home server, LAN 3270 access | ✅ Done | Create sandboxed LAN environment |
 | Rename of remaining text strings to MUSIC/SP UM1 | 🔄 In progress | Note UM1 status |
 | Mail renamed to `EMAIL` | ✅ Done | Avoid conflict with MAIL |
-| Remove McGill "Challenge" line from sign-on | 📋 Planned | Not in McGill Univ Environment |
-| UPD3 / UPD4 | ⏸ On hold (needs FORTG package) | FORTG package not located |
+| UPD3 / UPD4 | ✅ Done | FORTG package was located and applied |
 
 ---
 
